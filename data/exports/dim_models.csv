@@ -1,0 +1,11 @@
+model_id,provider_id,model_name,input_cost_per_1m,output_cost_per_1m,context_window,quality_tier,quality_score
+1,1,claude-3-5-sonnet,3.0,15.0,200000,Flagship,9.4
+2,1,claude-3-haiku,0.25,1.25,200000,Efficient,8.1
+3,1,claude-3-opus,15.0,75.0,200000,Premium Heavy,9.3
+4,2,gemini-1.5-flash,0.075,0.3,1000000,Efficient,8.2
+5,2,gemini-1.5-pro,1.25,5.0,1000000,Balanced,8.9
+6,4,gpt-4-turbo,10.0,30.0,128000,Legacy Heavy,8.9
+7,4,gpt-4o,2.5,10.0,128000,Flagship,9.2
+8,4,gpt-4o-mini,0.15,0.6,128000,Efficient,8.4
+9,3,llama-3-70b-instruct,0.59,0.79,8192,Open-Weight,8.3
+10,3,llama-3-8b-instruct,0.1,0.15,8192,Lightweight,7.5

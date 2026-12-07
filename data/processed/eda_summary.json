@@ -1,0 +1,183 @@
+{
+  "shape": {
+    "rows": 12000,
+    "columns": 30
+  },
+  "dtypes": {
+    "request_id": "str",
+    "timestamp": "datetime64[us]",
+    "user_id": "str",
+    "department": "str",
+    "team": "str",
+    "application_name": "str",
+    "provider": "str",
+    "model_name": "str",
+    "request_type": "str",
+    "input_tokens": "int64",
+    "output_tokens": "int64",
+    "total_tokens": "int64",
+    "input_cost": "float64",
+    "output_cost": "float64",
+    "total_cost": "float64",
+    "response_time_ms": "int64",
+    "status": "str",
+    "country": "str",
+    "business_value": "str",
+    "estimated_revenue": "float64",
+    "request_date": "str",
+    "fiscal_month": "str",
+    "day_of_week": "str",
+    "is_weekend": "bool",
+    "hour": "int64",
+    "cost_per_1k_tokens": "float64",
+    "net_benefit": "float64",
+    "is_success": "bool",
+    "token_outlier_flag": "bool",
+    "dow_num": "int32"
+  },
+  "missing_values": {
+    "request_id": 0,
+    "timestamp": 0,
+    "user_id": 0,
+    "department": 0,
+    "team": 0,
+    "application_name": 0,
+    "provider": 0,
+    "model_name": 0,
+    "request_type": 0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "total_tokens": 0,
+    "input_cost": 0,
+    "output_cost": 0,
+    "total_cost": 0,
+    "response_time_ms": 0,
+    "status": 0,
+    "country": 0,
+    "business_value": 0,
+    "estimated_revenue": 0,
+    "request_date": 0,
+    "fiscal_month": 0,
+    "day_of_week": 0,
+    "is_weekend": 0,
+    "hour": 0,
+    "cost_per_1k_tokens": 0,
+    "net_benefit": 0,
+    "is_success": 0,
+    "token_outlier_flag": 0,
+    "dow_num": 0
+  },
+  "duplicate_rows": 0,
+  "numeric_summary": {
+    "input_tokens": {
+      "count": 12000.0,
+      "mean": 1979.2854,
+      "std": 5461.9521,
+      "min": 48.0,
+      "25%": 520.0,
+      "50%": 1066.0,
+      "75%": 1939.25,
+      "max": 67865.0
+    },
+    "output_tokens": {
+      "count": 12000.0,
+      "mean": 383.8031,
+      "std": 518.1584,
+      "min": 0.0,
+      "25%": 154.0,
+      "50%": 261.0,
+      "75%": 435.0,
+      "max": 5781.0
+    },
+    "total_tokens": {
+      "count": 12000.0,
+      "mean": 2363.0885,
+      "std": 5831.2679,
+      "min": 62.0,
+      "25%": 874.75,
+      "50%": 1506.5,
+      "75%": 2298.0,
+      "max": 72361.0
+    },
+    "total_cost": {
+      "count": 12000.0,
+      "mean": 0.012,
+      "std": 0.0632,
+      "min": 0.0,
+      "25%": 0.0004,
+      "50%": 0.0023,
+      "75%": 0.0083,
+      "max": 1.3615
+    },
+    "response_time_ms": {
+      "count": 12000.0,
+      "mean": 1404.7028,
+      "std": 1788.5426,
+      "min": 90.0,
+      "25%": 732.0,
+      "50%": 1089.0,
+      "75%": 1488.0,
+      "max": 18489.0
+    },
+    "estimated_revenue": {
+      "count": 12000.0,
+      "mean": 0.0259,
+      "std": 0.0171,
+      "min": 0.0,
+      "25%": 0.0139,
+      "50%": 0.024,
+      "75%": 0.0351,
+      "max": 0.1066
+    }
+  },
+  "charts_generated": [
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\01_token_distribution.png",
+      "interpretation": "Right-skewed token usage shows most calls sit between 300\u20134,000 tokens, with a heavy anomaly tail above 10,000 tokens."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\02_cost_by_business_value.png",
+      "interpretation": "Low-value requests include extreme high-cost outliers, highlighting immediate model right-sizing opportunities."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\03_monthly_spend_vs_revenue.png",
+      "interpretation": "Both AI expenditure and estimated revenue grow steadily from June to November, with Q3/Q4 seasonal surges."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\04_provider_spend.png",
+      "interpretation": "Anthropic and OpenAI account for the majority of spend due to flagship/heavy model pricing, while Google/Meta offer lower cost per call."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\05_model_spend_vs_latency.png",
+      "interpretation": "Flash/mini models achieve sub-700ms latency at minimal total cost, whereas Opus/Turbo incur high spend and slower responses."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\06_department_spend.png",
+      "interpretation": "Engineering drives the largest AI expenditure, followed by Marketing, Research, and Sales."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\07_daily_usage_trend.png",
+      "interpretation": "Clear weekly cyclicality (weekday peaks, weekend troughs) sits atop an upward 6-month adoption curve."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\08_hourly_weekday_heatmap.png",
+      "interpretation": "Traffic concentrates between 08:00 and 18:00 on Monday\u2013Friday, confirming enterprise business-hour usage."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\09_status_breakdown.png",
+      "interpretation": "95.2% of calls succeed; the remaining ~4.8% failed/rate-limited/timed-out calls generate zero revenue."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\10_correlation_heatmap.png",
+      "interpretation": "Total cost correlates strongly with token counts while estimated revenue is only weakly correlated with raw token cost, underscoring the need for model optimization."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\11_request_type_tokens.png",
+      "interpretation": "RAG Q&A and summarization consume heavy input context, whereas code generation and content creation produce larger outputs."
+    },
+    {
+      "file": "C:\\Users\\kotojurajeshwari\\OneDrive\\Documents\\Desktop\\General Projects\\6.Medication Donation Center Locator 1\\AICostIQ\\docs\\screenshots\\eda\\12_outliers_tokens_vs_cost.png",
+      "interpretation": "Extreme token outliers drive disproportionate spend and form the primary target for Isolation Forest & RAG chunking."
+    }
+  ]
+}

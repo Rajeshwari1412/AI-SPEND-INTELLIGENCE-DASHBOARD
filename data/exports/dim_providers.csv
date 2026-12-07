@@ -1,0 +1,5 @@
+provider_id,provider_name,website,support_tier
+1,Anthropic,https://anthropic.com,Enterprise
+2,Google,https://ai.google.dev,Enterprise
+3,Meta,https://llama.meta.com,Hosted API
+4,OpenAI,https://openai.com,Enterprise

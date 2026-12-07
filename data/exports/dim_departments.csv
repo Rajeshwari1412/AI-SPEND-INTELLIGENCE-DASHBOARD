@@ -1,0 +1,8 @@
+department_id,department_name,cost_center_code,head_name
+1,Customer Support,CC-SUP-505,Priya Nair
+2,Engineering,CC-ENG-101,Aarav Mehta
+3,Finance,CC-FIN-303,Marcus Vance
+4,HR,CC-HR-404,Elena Rostova
+5,Marketing,CC-MKT-202,Sophia Lin
+6,Research,CC-RND-707,Dr. Kenji Sato
+7,Sales,CC-SLS-606,Daniel Brooks
